@@ -28,7 +28,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@swc/cli": "^0.8.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "glob-exec": "^0.1.1",
     "lightningcss-cli": "^1.33.0"
   }
