@@ -11,7 +11,7 @@
   "author": "Dawid Drelichowski",
   "license": "ISC",
   "dependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "json-server": "^0.17.4"
   }
 }
